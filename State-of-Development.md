@@ -13,6 +13,7 @@ The following two terms are used to describe the state of a feature / functional
 
 - Pixelizations: The rectangular and adaptive pixelizations are fully implemented, but neither are integrated. 
 - Multi-plane modeling: The multi-plane ray-tracer is fully implemented, but not yet integrated.
+- Automatic prior linking: Use the total luminosity / Einstein mass of galaxys to automatically set up its priors for a subsequent phase, even if the lens model changes.
 
 Mid-term (Late 2018 - Early 2019)
 
