@@ -15,7 +15,7 @@ The following two terms are used to describe the state of a feature / functional
 - Multi-plane modeling: The multi-plane ray-tracer is fully implemented, but not yet integrated.
 - Automatic prior linking: Use the total luminosity / Einstein mass of galaxys to automatically set up its priors for a subsequent phase, even if the lens model changes.
 
-Mid-term (Late 2018 - Early 2019)
+**Mid-term (Late 2018 - Early 2019)**
 
 - Strongly lensed quasar modeling. Requires implementation, but fits into the design of the _galaxy_prior_ / _ray_tracing_ modules.
 - Multiple pixelization fitting of source's (e.g. double Einstein rings). Requires implementation, but also fits into the design of the _fitting_ module.
