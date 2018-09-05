@@ -1,2 +1,0 @@
-- 
-- Use an iterative grid for the LensSourceTracer when evaluating the image-plane lens galaxy light profile(s).
