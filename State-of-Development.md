@@ -24,9 +24,11 @@ The following two terms are used to describe the state of a feature / functional
 
 **Shortish-term (October 2018 - November 2018):**
 
+- Strong lens quasar modeling. Requires implementation, but fits into the design of the _galaxy_prior_ / _ray_tracing_ modules.
+- PSF model updating during fitting - build into hyper-parameter optimization.
+- A pixelization that adapts to the source galaxy's surface-brightness.
 
 **Mid-term (Late 2018 - Early 2019)**
 
-- Multiple pixelization fitting of source's (e.g. double Einstein rings). Requires implementation, but also fits into the design of the _fitting_ module.
-
-- Multi-plane modeling: The multi-plane ray-tracer is fully implemented, but not yet integrated.
+- Multi-plane modeling: The multi-plane ray-tracer is fully implemented, but needs integration. Doing this right will require a lot of careful thought, so priority is on lens+source plane modeling for now.
+- Multiple pixelization fitting of source's (e.g. double Einstein rings). Requires implementation, but fits into the design of the _fitting_ module.
