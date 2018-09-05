@@ -17,7 +17,6 @@ The following two terms are used to describe the state of a feature / functional
 
 **Short-term (September - October 2018):**
 
-- Use an iterative grid for the LensSourceTracer when evaluating the image-plane lens galaxy light profile(s).
 - LensSourcePlane modeling using a source-galaxy with a pixelization. In terms of pixelizations, the rectangular and Voronoi pixelizations are implemented but awaiting integration. 
 - Hyper-parameter optimization: Build into each phase and make it switch on / off for a use via bool. Allow for customization by manually setting up a hyper-parameter phase.
 - Automatic prior linking: Use the inheritance and the geometry, total luminosity / Einstein mass of galaxy to automatically set up its priors for a subsequent phase, even if the lens model changes. This will be default prior passing, changing the 'prior pass' function to a 'prior override' function.
